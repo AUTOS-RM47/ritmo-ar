@@ -1,0 +1,26 @@
+{
+  "name": "RitmoAR — Fitness y Nutrición Integral",
+  "short_name": "RitmoAR",
+  "description": "Entrenamiento en ciclos de 6 semanas, nutrición argentina, lista de compras, batch cooking y Health Connect.",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f6f2",
+  "theme_color": "#114b3e",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
