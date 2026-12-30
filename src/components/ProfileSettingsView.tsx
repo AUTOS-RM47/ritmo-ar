@@ -516,7 +516,8 @@ export const ProfileSettingsView: React.FC<ProfileSettingsViewProps> = ({
 
             {!Capacitor.isNativePlatform() && (
               <a
-                href="https://github.com/AUTOS-RM47/ritmo-ar/releases/latest/download/RitmoAR.apk"
+                href="https://autos-rm47.github.io/ritmo-ar/RitmoAR.apk"
+                download="RitmoAR.apk"
                 className="btn btn-primary btn-block"
                 style={{ marginBottom: 10, textDecoration: 'none' }}
               >

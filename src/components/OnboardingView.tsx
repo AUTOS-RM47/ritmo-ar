@@ -118,7 +118,8 @@ export const OnboardingView: React.FC<OnboardingViewProps> = ({
           {!Capacitor.isNativePlatform() && (
             <div style={{ marginTop: 12, display: 'flex', flexDirection: 'column', gap: 6 }}>
               <a
-                href="https://github.com/AUTOS-RM47/ritmo-ar/releases/latest/download/RitmoAR.apk"
+                href="https://autos-rm47.github.io/ritmo-ar/RitmoAR.apk"
+                download="RitmoAR.apk"
                 className="btn btn-accent btn-sm"
                 style={{ textDecoration: 'none', alignSelf: 'flex-start' }}
               >
